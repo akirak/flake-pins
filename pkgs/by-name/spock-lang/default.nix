@@ -5,6 +5,7 @@
   aws-lc,
   sqlite,
   src,
+  skills,
 }:
 let
   pname = "spock";
@@ -32,6 +33,10 @@ rustPlatform.buildRustPackage {
     aws-lc
     sqlite
   ];
+
+  passthru = {
+    inherit skills;
+  };
 
   # The workspace test suite requires external solvers and GPU hardware.
   doCheck = false;
