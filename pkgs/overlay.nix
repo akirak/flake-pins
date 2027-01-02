@@ -33,6 +33,10 @@ let
 
   sources = import ../deps/non-flakes;
 
+  spockLangSkills = callPackage ./by-name/spock-lang/skills.nix {
+    src = sources.spock;
+  };
+
   overrideSources =
     names:
     prev.lib.genAttrs names (
@@ -111,6 +115,11 @@ in
     ffmpeg-qsv = pinnedNixosUnstable.callPackage ./by-name/ffmpeg/qsv.nix { };
 
     # unpackaged in nixpkgs
+    spock-lang = callPackage ./by-name/spock-lang {
+      src = sources.spock;
+      skills = spockLangSkills;
+    };
+    spock-lang-skills = spockLangSkills;
     # h5i = callPackage ./by-name/h5i { };
   };
 

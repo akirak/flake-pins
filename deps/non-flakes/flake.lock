@@ -2,12 +2,30 @@
   "nodes": {
     "root": {
       "inputs": {
+        "spock": "spock",
         "wn2sql": "wn2sql",
         "zsh-auto-notify": "zsh-auto-notify",
         "zsh-fast-syntax-highlighting": "zsh-fast-syntax-highlighting",
         "zsh-fzy": "zsh-fzy",
         "zsh-history-filter": "zsh-history-filter",
         "zsh-nix-shell": "zsh-nix-shell"
+      }
+    },
+    "spock": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798807726,
+        "narHash": "sha256-PCWk0yS2uGlVEFRBsq/jBDK9hCrhgDi78JpKMDn+Ibc=",
+        "owner": "leostera",
+        "repo": "spock",
+        "rev": "6cf58e0aaf186d6414facaaee81e20340b4d1041",
+        "type": "github"
+      },
+      "original": {
+        "owner": "leostera",
+        "ref": "v0.22.0",
+        "repo": "spock",
+        "type": "github"
       }
     },
     "wn2sql": {
