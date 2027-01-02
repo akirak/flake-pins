@@ -111,6 +111,7 @@ in
     ffmpeg-qsv = pinnedNixosUnstable.callPackage ./by-name/ffmpeg/qsv.nix { };
 
     # unpackaged in nixpkgs
+    spock-lang = callPackage ./by-name/spock-lang { src = sources.spock; };
     # h5i = callPackage ./by-name/h5i { };
   };
 

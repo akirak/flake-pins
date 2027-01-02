@@ -1,5 +1,10 @@
 {
   inputs = {
+    spock = {
+      url = "github:leostera/spock/v0.22.0";
+      flake = false;
+    };
+
     wn2sql = {
       url = "https://github.com/rbergmair/wn2sql/releases/download/v0.99.4a/wn2sql-0.99.4a.tar";
       flake = false;
